@@ -1,10 +1,10 @@
-// CX Warm-Up Coach 4.1 – PWA 1.1
+// Warm-up Coach 5.0 – PWA 1.1
 const PREFIX = 'cx-warmup:' + self.registration.scope + ':';
-const CACHE = PREFIX + '4.1-pwa1';
+const CACHE = PREFIX + '5.0-pwa1';
 const BASE = new URL('./', self.location.href);
 const url = name => new URL(name, BASE).href;
 const INDEX = url('index.html');
-const ASSETS = ['index.html','manifest.json','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png'].map(url);
+const ASSETS = ['index.html','manifest.json','am-wu-192.png','am-wu-512.png','am-wu-maskable-512.png','am-wu-apple-touch.png'].map(url);
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);

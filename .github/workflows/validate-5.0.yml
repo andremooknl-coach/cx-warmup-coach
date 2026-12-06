@@ -1,0 +1,27 @@
+name: Validate Warm-up Coach 5.0
+on:
+  push:
+    branches: ['release/5.0']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Engine regression tests
+        run: node --test engine-4.1/validation.test.mjs engine-4.1/alpha6.test.mjs
+      - name: Checkout pinned previous production version
+        run: git worktree add --detach "$RUNNER_TEMP/warmup-v41" 01ef7abebcbc788785673f625ccd8b89946afca1
+      - name: Install browser test dependencies
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Actual app migration, evaluation, library and offline PWA
+        run: OLD_APP_DIR="$RUNNER_TEMP/warmup-v41" node release-tests/browser5.test.mjs
