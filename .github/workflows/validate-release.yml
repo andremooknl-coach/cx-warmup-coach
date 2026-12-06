@@ -1,0 +1,28 @@
+name: Validate warm-up 4.1 release
+on:
+  push:
+    branches: ['release/4.1-alpha6']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Engine regression tests
+        run: node --test engine-4.1/validation.test.mjs engine-4.1/alpha6.test.mjs
+      - name: Checkout pinned previous production version
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/warmup-v40" a6ae73824fb2e618683dff908a1c069e8d9815ae
+      - name: Install browser test dependencies
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Actual app, profile migration and offline PWA upgrade
+        run: OLD_APP_DIR="$RUNNER_TEMP/warmup-v40" node engine-4.1/browser.test.mjs
