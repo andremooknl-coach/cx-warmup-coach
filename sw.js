@@ -1,6 +1,6 @@
-// CX Warm-Up Coach 3.4 – PWA 1.0
+// CX Warm-Up Coach 4.0 beta – PWA 1.0
 const PREFIX = 'cx-warmup:' + self.registration.scope + ':';
-const CACHE = PREFIX + '3.4-pwa1';
+const CACHE = PREFIX + '4.0-beta-pwa1';
 const BASE = new URL('./', self.location.href);
 const url = name => new URL(name, BASE).href;
 const INDEX = url('index.html');
