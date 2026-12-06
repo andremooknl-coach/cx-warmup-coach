@@ -6,7 +6,7 @@ const signature=r=>r.blocks.map(b=>[b.sec,b.rpe,b.lo,b.hi]);
 // Hand-transcribed original v4.0 WU04 from the source audit. Includes exact recovery.
 const original=[[600,'2–3',45,60],[180,'4',60,70],[240,'5',70,80],[120,'6',80,90],[60,'7',90,100],[120,'2',40,55],[20,'8',115,135],[100,'2',40,55],[20,'8',115,135],[100,'2',40,55],[6,'9',null,null],[114,'2',40,55],[6,'9',null,null],[114,'2',40,55],[120,'2',40,55]];
 const acts=r=>active(r).map(b=>[b.id,b.sec]);
-test('Quinty original six answers: exact WU04 dose and 5 min wait',()=>{let r=g({});assert.equal(r.baseId,'WU04');assert.equal(r.total,1920);assert.deepEqual(signature(r),original);assert.equal(r.plan.waitMin,5);});
+test('Slow Starter reference original six answers: exact WU04 dose and 5 min wait',()=>{let r=g({});assert.equal(r.baseId,'WU04');assert.equal(r.total,1920);assert.deepEqual(signature(r),original);assert.equal(r.plan.waitMin,5);});
 test('migrated unknown extra responses do not erase original WU04',()=>{const p=migrateProfile({answers:q.a,activation:{respSprint:'unknown',respLong:'unknown',respTempo:'unknown'}});assert.deepEqual(signature(g(p.activation)),original);});
 test('known positive specific response preserves WU04',()=>assert.deepEqual(signature(g({experience:'experienced',ageGroup:'U19',respSprint:'positive',respShort:'positive'})),original));
 test('climb replaces openers, retains a short acceleration',()=>assert.deepEqual(acts(g({race:'climb',respTempo:'positive'})),[['M07',180],['M04',6]]));
