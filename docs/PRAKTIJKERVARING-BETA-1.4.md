@@ -1,0 +1,7 @@
+# Beta 1.4 – voorbereiding op basis van praktijkervaring
+
+- Twee routes zonder bevestigde geteste warming-up, drie zodra minstens één bestaand testedIds-id geldig is. Favoriet telt niet. Bestaande zelfbevestigingen en imports blijven geldig; de app verzint geen aantallen of evaluaties.
+- Praktijkroute: selecteer wedstrijdgegevens, zoek passende schema’s uit de geteste bibliotheek. Conservatieve classificatietabel per type/opening; actuele automatische berekening en handmatige originele-schema-controle voor veiligheid, tijd, bekende reacties en herstel. Geen automatische verkorting of ander schema. Indien geen match expliciet overstappen naar profiel of bibliotheek. De rangorde geeft een ontwerpvoorkeur, geen bewezen prestatievoordeel.
+- Bevestigde schema’s worden exact uitgevoerd; wachttijd en kloktijd worden voor vandaag opnieuw gepland.
+- Optioneel positieve evaluatie vastleggen, met datum, discipline, opening, weer, antwoorden, opnieuw gebruiken en trainer beoordeeld. Maximaal 30 records per protocol, maximaal één record per datum. Alleen lokaal of via expliciete export/import. Bestaande twee positieve testdagen voor een bevestigingsvoorstel blijven behouden, handmatige bevestiging blijft mogelijk. Geen automatische profielaanpassing. Aantal opgeslagen evaluaties is niet het totale aantal uitgevoerde warming-ups.
+- Automatische en handmatige rekenengine en 42 referentieprotocollen byte-identiek. Koude extra opbouw en alternatieve ongeteste adviezen blijven aparte ontwikkelpunten. Praktijkvalidatie van matchregels blijft nodig.

@@ -1,0 +1,937 @@
+[
+  {
+    "id": "WU34",
+    "name": "Criterium Speed",
+    "classification": "CRIT_SPEED",
+    "scenario": {
+      "discipline": "crit",
+      "opening": "fast"
+    },
+    "total": 1326,
+    "blocks": [
+      {
+        "sec": 600,
+        "rpe": "2–3",
+        "lo": 45,
+        "hi": 60,
+        "desc": "Fiets rustig en soepel.",
+        "phase": "warm",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "4",
+        "lo": 60,
+        "hi": 70,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 120,
+        "rpe": "5",
+        "lo": 70,
+        "hi": 80,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 60,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 20,
+        "rpe": "8",
+        "lo": 100,
+        "hi": 115,
+        "desc": "Rijd kort en stevig, niet maximaal.",
+        "phase": "effort",
+        "effort": "short",
+        "kind": "steady",
+        "priority": 1
+      },
+      {
+        "sec": 100,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 20,
+        "rpe": "8",
+        "lo": 100,
+        "hi": 115,
+        "desc": "Rijd kort en stevig, niet maximaal.",
+        "phase": "effort",
+        "effort": "short",
+        "kind": "steady",
+        "priority": 2
+      },
+      {
+        "sec": 100,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 6,
+        "rpe": "8–9",
+        "lo": null,
+        "hi": null,
+        "desc": "Versnel krachtig en gecontroleerd, niet maximaal.",
+        "phase": "effort",
+        "effort": "sprint",
+        "kind": "acceleration",
+        "priority": 2
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      }
+    ],
+    "minimum_wait_min": 5,
+    "status": "alpha3_training_candidate",
+    "reviewStatus": "overlap-review",
+    "exactDoseMatches": [],
+    "notice": "Referentie voor normaal weer, fitte en getrainde renner met bevestigde positieve respons; dynamisch advies kan afwijken. Nog vergelijken met bestaande referenties voordat dit een vaste bibliotheekvermelding wordt."
+  },
+  {
+    "id": "WU35",
+    "name": "Criterium Stop & Go",
+    "classification": "CRIT_STOPGO",
+    "scenario": {
+      "discipline": "crit",
+      "opening": "repeated"
+    },
+    "total": 1446,
+    "blocks": [
+      {
+        "sec": 540,
+        "rpe": "2–3",
+        "lo": 45,
+        "hi": 60,
+        "desc": "Fiets rustig en soepel.",
+        "phase": "warm",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "4",
+        "lo": 60,
+        "hi": 70,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "5",
+        "lo": 75,
+        "hi": 85,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 60,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 20,
+        "rpe": "8",
+        "lo": 100,
+        "hi": 115,
+        "desc": "Rijd kort en stevig, niet maximaal.",
+        "phase": "effort",
+        "effort": "short",
+        "kind": "steady",
+        "priority": 1
+      },
+      {
+        "sec": 100,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 20,
+        "rpe": "8",
+        "lo": 100,
+        "hi": 115,
+        "desc": "Rijd kort en stevig, niet maximaal.",
+        "phase": "effort",
+        "effort": "short",
+        "kind": "steady",
+        "priority": 2
+      },
+      {
+        "sec": 100,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 6,
+        "rpe": "8–9",
+        "lo": null,
+        "hi": null,
+        "desc": "Versnel krachtig en gecontroleerd, niet maximaal.",
+        "phase": "effort",
+        "effort": "sprint",
+        "kind": "acceleration",
+        "priority": 2
+      },
+      {
+        "sec": 114,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 6,
+        "rpe": "8–9",
+        "lo": null,
+        "hi": null,
+        "desc": "Versnel krachtig en gecontroleerd, niet maximaal.",
+        "phase": "effort",
+        "effort": "sprint",
+        "kind": "acceleration",
+        "priority": 3
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      }
+    ],
+    "minimum_wait_min": 5,
+    "status": "alpha3_training_candidate",
+    "reviewStatus": "retain-for-training-test",
+    "exactDoseMatches": [],
+    "notice": "Referentie voor normaal weer, fitte en getrainde renner met bevestigde positieve respons; dynamisch advies kan afwijken. Kandidaat voor praktijktest."
+  },
+  {
+    "id": "WU36",
+    "name": "Road Easy Start",
+    "classification": "ROAD_EASY",
+    "scenario": {
+      "discipline": "road",
+      "opening": "easy",
+      "hardAfter": 20
+    },
+    "total": 900,
+    "blocks": [
+      {
+        "sec": 480,
+        "rpe": "2–3",
+        "lo": 45,
+        "hi": 60,
+        "desc": "Fiets rustig en soepel.",
+        "phase": "warm",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "4",
+        "lo": 60,
+        "hi": 70,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 120,
+        "rpe": "5",
+        "lo": 70,
+        "hi": 80,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      }
+    ],
+    "minimum_wait_min": 5,
+    "status": "alpha3_training_candidate",
+    "reviewStatus": "retain-for-training-test",
+    "exactDoseMatches": [],
+    "notice": "Referentie voor normaal weer, fitte en getrainde renner met bevestigde positieve respons; dynamisch advies kan afwijken. Kandidaat voor praktijktest."
+  },
+  {
+    "id": "WU37",
+    "name": "Road Fast Start",
+    "classification": "ROAD_FAST",
+    "scenario": {
+      "discipline": "road",
+      "opening": "fast"
+    },
+    "total": 1340,
+    "blocks": [
+      {
+        "sec": 600,
+        "rpe": "2–3",
+        "lo": 45,
+        "hi": 60,
+        "desc": "Fiets rustig en soepel.",
+        "phase": "warm",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "4",
+        "lo": 60,
+        "hi": 70,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 120,
+        "rpe": "5",
+        "lo": 70,
+        "hi": 80,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "6–7",
+        "lo": 85,
+        "hi": 95,
+        "desc": "Rijd gelijkmatig en houd reserve.",
+        "phase": "effort",
+        "effort": "tempo",
+        "kind": "steady",
+        "priority": 1
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 20,
+        "rpe": "8",
+        "lo": 100,
+        "hi": 115,
+        "desc": "Rijd kort en stevig, niet maximaal.",
+        "phase": "effort",
+        "effort": "short",
+        "kind": "steady",
+        "priority": 2
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      }
+    ],
+    "minimum_wait_min": 5,
+    "status": "alpha3_training_candidate",
+    "reviewStatus": "overlap-review",
+    "exactDoseMatches": [],
+    "notice": "Referentie voor normaal weer, fitte en getrainde renner met bevestigde positieve respons; dynamisch advies kan afwijken. Nog vergelijken met bestaande referenties voordat dit een vaste bibliotheekvermelding wordt."
+  },
+  {
+    "id": "WU38",
+    "name": "Crosswind Activation",
+    "classification": "CROSSWIND",
+    "scenario": {
+      "discipline": "loop",
+      "opening": "fast",
+      "echelon": "likely",
+      "wind": "cross",
+      "exposure": "open"
+    },
+    "total": 1566,
+    "blocks": [
+      {
+        "sec": 600,
+        "rpe": "2–3",
+        "lo": 45,
+        "hi": 60,
+        "desc": "Fiets rustig en soepel.",
+        "phase": "warm",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "4",
+        "lo": 60,
+        "hi": 70,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 120,
+        "rpe": "5",
+        "lo": 70,
+        "hi": 80,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "6–7",
+        "lo": 85,
+        "hi": 95,
+        "desc": "Rijd gelijkmatig en houd reserve.",
+        "phase": "effort",
+        "effort": "tempo",
+        "kind": "steady",
+        "priority": 1
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 20,
+        "rpe": "8",
+        "lo": 100,
+        "hi": 115,
+        "desc": "Rijd kort en stevig, niet maximaal.",
+        "phase": "effort",
+        "effort": "short",
+        "kind": "steady",
+        "priority": 2
+      },
+      {
+        "sec": 100,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 20,
+        "rpe": "8",
+        "lo": 100,
+        "hi": 115,
+        "desc": "Rijd kort en stevig, niet maximaal.",
+        "phase": "effort",
+        "effort": "short",
+        "kind": "steady",
+        "priority": 2
+      },
+      {
+        "sec": 100,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 6,
+        "rpe": "8–9",
+        "lo": null,
+        "hi": null,
+        "desc": "Versnel krachtig en gecontroleerd, niet maximaal.",
+        "phase": "effort",
+        "effort": "sprint",
+        "kind": "acceleration",
+        "priority": 3
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      }
+    ],
+    "minimum_wait_min": 5,
+    "status": "alpha3_training_candidate",
+    "reviewStatus": "retain-for-training-test",
+    "exactDoseMatches": [],
+    "notice": "Referentie voor normaal weer, fitte en getrainde renner met bevestigde positieve respons; dynamisch advies kan afwijken. Kandidaat voor praktijktest."
+  },
+  {
+    "id": "WU39",
+    "name": "Short Time Trial",
+    "classification": "TT_SHORT",
+    "scenario": {
+      "discipline": "tt",
+      "duration": 10,
+      "opening": "steady"
+    },
+    "total": 1740,
+    "blocks": [
+      {
+        "sec": 600,
+        "rpe": "2–3",
+        "lo": 45,
+        "hi": 60,
+        "desc": "Fiets rustig en soepel.",
+        "phase": "warm",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 240,
+        "rpe": "4",
+        "lo": 60,
+        "hi": 70,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "5",
+        "lo": 75,
+        "hi": 85,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 120,
+        "rpe": "6–7",
+        "lo": 90,
+        "hi": 100,
+        "desc": "Rijd gelijkmatig en houd reserve.",
+        "phase": "effort",
+        "effort": "tempo",
+        "kind": "steady",
+        "priority": 1
+      },
+      {
+        "sec": 180,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 120,
+        "rpe": "6–7",
+        "lo": 90,
+        "hi": 100,
+        "desc": "Rijd gelijkmatig en houd reserve.",
+        "phase": "effort",
+        "effort": "tempo",
+        "kind": "steady",
+        "priority": 1
+      },
+      {
+        "sec": 180,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 20,
+        "rpe": "8",
+        "lo": 105,
+        "hi": 115,
+        "desc": "Rijd kort en stevig, niet maximaal.",
+        "phase": "effort",
+        "effort": "short",
+        "kind": "steady",
+        "priority": 2
+      },
+      {
+        "sec": 40,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 60,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      }
+    ],
+    "minimum_wait_min": 5,
+    "status": "alpha3_training_candidate",
+    "reviewStatus": "retain-for-training-test",
+    "exactDoseMatches": [],
+    "notice": "Referentie voor normaal weer, fitte en getrainde renner met bevestigde positieve respons; dynamisch advies kan afwijken. Kandidaat voor praktijktest."
+  },
+  {
+    "id": "WU40",
+    "name": "Long Time Trial",
+    "classification": "TT_LONG",
+    "scenario": {
+      "discipline": "tt",
+      "duration": 45,
+      "opening": "steady"
+    },
+    "total": 1500,
+    "blocks": [
+      {
+        "sec": 600,
+        "rpe": "2–3",
+        "lo": 45,
+        "hi": 60,
+        "desc": "Fiets rustig en soepel.",
+        "phase": "warm",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "4",
+        "lo": 65,
+        "hi": 75,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 120,
+        "rpe": "5",
+        "lo": 75,
+        "hi": 85,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "5–6",
+        "lo": 85,
+        "hi": 90,
+        "desc": "Rijd gelijkmatig en houd reserve.",
+        "phase": "effort",
+        "effort": "tempo",
+        "kind": "steady",
+        "priority": 1
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 180,
+        "rpe": "6–7",
+        "lo": 90,
+        "hi": 95,
+        "desc": "Rijd gelijkmatig en houd reserve.",
+        "phase": "effort",
+        "effort": "tempo",
+        "kind": "steady",
+        "priority": 1
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      }
+    ],
+    "minimum_wait_min": 5,
+    "status": "alpha3_training_candidate",
+    "reviewStatus": "retain-for-training-test",
+    "exactDoseMatches": [],
+    "notice": "Referentie voor normaal weer, fitte en getrainde renner met bevestigde positieve respons; dynamisch advies kan afwijken. Kandidaat voor praktijktest."
+  },
+  {
+    "id": "WU41",
+    "name": "Short Climb",
+    "classification": "CLIMB_SHORT",
+    "scenario": {
+      "discipline": "climb",
+      "duration": 8,
+      "startFormat": "individual",
+      "opening": "climb"
+    },
+    "total": 1700,
+    "blocks": [
+      {
+        "sec": 600,
+        "rpe": "2–3",
+        "lo": 45,
+        "hi": 60,
+        "desc": "Fiets rustig en soepel.",
+        "phase": "warm",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "4",
+        "lo": 65,
+        "hi": 75,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "5",
+        "lo": 75,
+        "hi": 85,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "6–7",
+        "lo": 85,
+        "hi": 95,
+        "desc": "Rijd gelijkmatig en houd reserve.",
+        "phase": "effort",
+        "effort": "tempo",
+        "kind": "steady",
+        "priority": 1
+      },
+      {
+        "sec": 180,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 120,
+        "rpe": "6–7",
+        "lo": 90,
+        "hi": 100,
+        "desc": "Rijd gelijkmatig en houd reserve.",
+        "phase": "effort",
+        "effort": "tempo",
+        "kind": "steady",
+        "priority": 1
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      },
+      {
+        "sec": 20,
+        "rpe": "7–8",
+        "lo": 100,
+        "hi": 110,
+        "desc": "Rijd kort en stevig, niet maximaal.",
+        "phase": "effort",
+        "effort": "short",
+        "kind": "steady",
+        "priority": 2
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      }
+    ],
+    "minimum_wait_min": 5,
+    "status": "alpha3_training_candidate",
+    "reviewStatus": "retain-for-training-test",
+    "exactDoseMatches": [],
+    "notice": "Referentie voor normaal weer, fitte en getrainde renner met bevestigde positieve respons; dynamisch advies kan afwijken. Kandidaat voor praktijktest."
+  },
+  {
+    "id": "WU42",
+    "name": "Long Climb",
+    "classification": "CLIMB_LONG",
+    "scenario": {
+      "discipline": "climb",
+      "duration": 45,
+      "startFormat": "individual",
+      "opening": "climb"
+    },
+    "total": 1440,
+    "blocks": [
+      {
+        "sec": 600,
+        "rpe": "2–3",
+        "lo": 45,
+        "hi": 60,
+        "desc": "Fiets rustig en soepel.",
+        "phase": "warm",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 240,
+        "rpe": "4",
+        "lo": 65,
+        "hi": 75,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 180,
+        "rpe": "5",
+        "lo": 75,
+        "hi": 85,
+        "desc": "Verhoog het tempo geleidelijk.",
+        "phase": "build",
+        "effort": null,
+        "kind": "steady"
+      },
+      {
+        "sec": 300,
+        "rpe": "5–6",
+        "lo": 85,
+        "hi": 92,
+        "desc": "Rijd gelijkmatig en houd reserve.",
+        "phase": "effort",
+        "effort": "tempo",
+        "kind": "steady",
+        "priority": 1
+      },
+      {
+        "sec": 120,
+        "rpe": "2",
+        "lo": 40,
+        "hi": 55,
+        "desc": "Fiets rustig en herstel.",
+        "phase": "recovery",
+        "effort": null,
+        "kind": "recovery"
+      }
+    ],
+    "minimum_wait_min": 5,
+    "status": "alpha3_training_candidate",
+    "reviewStatus": "retain-for-training-test",
+    "exactDoseMatches": [],
+    "notice": "Referentie voor normaal weer, fitte en getrainde renner met bevestigde positieve respons; dynamisch advies kan afwijken. Kandidaat voor praktijktest."
+  }
+]
