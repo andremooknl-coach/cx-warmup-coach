@@ -1,6 +1,6 @@
-// Warm-up Coach 6.0 – production PWA
+// Warm-up Coach 6.1 – production PWA
 const PREFIX = 'cx-warmup:' + self.registration.scope + ':';
-const CACHE = PREFIX + '6.0-pwa1';
+const CACHE = PREFIX + '6.1-pwa1';
 const BASE = new URL('./', self.location.href);
 const url = name => new URL(name, BASE).href;
 const INDEX = url('index.html');

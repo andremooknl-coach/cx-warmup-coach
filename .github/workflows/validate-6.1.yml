@@ -1,0 +1,27 @@
+name: Validate Warm-up Coach 6.1
+on:
+  push:
+    branches: ['main', 'release/6.1']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Engine and cache regression tests
+        run: node --test source/alpha3/classifier.test.mjs source/alpha3/engine.test.mjs source/alpha3/alpha3.test.mjs source/alpha3/alpha41.test.mjs pwa-cache.test.mjs
+      - name: Checkout pinned 6.0 production version
+        run: git worktree add --detach "$RUNNER_TEMP/warmup-v60" 8651432d021436580f203ba7ae3be6dda83ac4d0
+      - name: Install browser test dependencies
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Actual PWA installation, update, isolation, coach links and offline restart
+        run: OLD_APP_DIR="$RUNNER_TEMP/warmup-v60" node release-tests/browser61.test.mjs
